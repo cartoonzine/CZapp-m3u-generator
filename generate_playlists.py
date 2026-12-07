@@ -14,6 +14,7 @@ from io import BytesIO
 from datetime import datetime, timezone
 from urllib.parse import unquote, urlparse, urlunparse
 from bs4 import BeautifulSoup
+from cz_latino import generate_cz_latino   # 🇧🇷🌎 listas do Cartoonzine (português e espanhol)
 
 # Disable the InsecureRequestWarning
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -806,6 +807,7 @@ GENERATOR_PREFIXES = {
     "samsungtvplus": ("samsungtvplus_",),
     "tubi":          ("tubi_",),
     "roku":          ("roku_",),
+    "cz":            ("cz_",),
 }
 
 if __name__ == "__main__":
@@ -817,6 +819,7 @@ if __name__ == "__main__":
         ("samsungtvplus", generate_samsungtvplus_m3u),
         ("tubi",          generate_tubi_m3u),
         ("roku",          generate_roku_m3u),
+        ("cz",            generate_cz_latino),   # por último: usa as listas acima
     ]
 
     for name, func in generators:

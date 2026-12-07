@@ -1,3 +1,19 @@
+# CZapp M3U Generator (Cartoonzine)
+
+Fork de BuddyChewChew/app-m3u-generator com listas em **português e espanhol** (`cz_latino.py`), atualizadas todo dia pelo GitHub Actions:
+
+| Arquivo | O que tem |
+|---|---|
+| `playlists/cz_brasil.m3u` / `cz_portugal.m3u` | Pluto TV Brasil + canais em português dos serviços dos EUA |
+| `playlists/cz_espanha.m3u` | Pluto TV + Samsung TV Plus + Plex da Espanha |
+| `playlists/cz_mexico.m3u`, `cz_argentina.m3u`, `cz_chile.m3u`, `cz_colombia.m3u`, `cz_peru.m3u`, `cz_venezuela.m3u` e demais latinos | Pluto TV (México ou Argentina) + Plex México + canais em espanhol do Samsung TV Plus, Plex, Roku e Tubi dos EUA |
+| `playlists/cz_latinos_todos.m3u` | todos os canais em espanhol, agrupados por origem |
+| `playlists/cz_espanhol_eua.m3u` | só os canais em espanhol dos serviços dos EUA |
+
+Link para o app: `https://raw.githubusercontent.com/cartoonzine/CZapp-m3u-generator/main/playlists/cz_brasil.m3u`
+
+---
+
 # ⭐ FAST Service M3U Playlist Generator
 
 ![Build Status](https://github.com/BuddyChewChew/app-m3u-generator/actions/workflows/generate_playlists.yml/badge.svg)

@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - 'generate_playlists.py'
+      - 'cz_latino.py'
       - '.github/workflows/generate_playlists.yml'
 
 permissions:
